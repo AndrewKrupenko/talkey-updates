@@ -6,7 +6,7 @@ Hold a key, speak, let go — the text appears wherever your cursor is: in email
 
 ## ⬇️ Download
 
-**[Download Talkey 2026.12.12](https://raw.githubusercontent.com/AndrewKrupenko/talkey-updates/main/Talkey-20261212.1732.zip)**
+**[Download Talkey 2026.12.12](https://raw.githubusercontent.com/AndrewKrupenko/talkey-updates/main/Talkey-20261212.2207.zip)**
 
 Requires a Mac with Apple Silicon (M1 or newer) and macOS 14 or newer, plus about 7 GB of free disk space for the models.
 
@@ -27,8 +27,9 @@ Requires a Mac with Apple Silicon (M1 or newer) and macOS 14 or newer, plus abou
 | Do this | Get this |
 |---|---|
 | Hold **right Shift**, speak, let go | The text is typed at the cursor |
+| **Quickly press left Command twice**, speak (no need to hold the key), press **left Command** once more | The text is typed at the cursor — handy for longer thoughts. The double-tap key can be changed or turned off in Settings → Keys |
 | Hold **right Shift + right Cmd**, speak, let go | The translation is typed (into English by default) |
-| Press any key while recording | Recording is cancelled |
+| Press any key while holding, or **Esc** in hands-free recording | Recording is cancelled |
 
 - The Talkey icon lives **in the menu bar at the top of the screen**. Click it for the menu and the settings window. You can close the window — dictation keeps working.
 - **Calls:** the "Calls" tab → "Start recording". After the call, Talkey makes a transcript and a summary. Let the other people know you're recording.
