@@ -1,43 +1,45 @@
-# Talkey — диктовка для Mac
+# Talkey — dictation for Mac
 
-Зажали клавишу, сказали, отпустили — текст появился там, где стоит курсор: в почте, мессенджере, заметках, коде. Всё работает прямо на вашем Mac: голос и текст никуда не отправляются.
+**English** · [Русский](README.ru.md)
 
-## ⬇️ Скачать
+Hold a key, speak, let go — the text appears wherever your cursor is: in email, chats, notes, code. Everything runs right on your Mac: your voice and text never leave it.
 
-**[Скачать Talkey 2026.12.12](https://raw.githubusercontent.com/AndrewKrupenko/talkey-updates/main/Talkey-20261212.1709.zip)**
+## ⬇️ Download
 
-Нужен Mac на Apple Silicon (M1 и новее) и macOS 14 или новее. На диске — около 7 ГБ свободного места под модели.
+**[Download Talkey 2026.12.12](https://raw.githubusercontent.com/AndrewKrupenko/talkey-updates/main/Talkey-20261212.1709.zip)**
 
-## Установка (5 минут, один раз)
+Requires a Mac with Apple Silicon (M1 or newer) and macOS 14 or newer, plus about 7 GB of free disk space for the models.
 
-1. **Распакуйте архив** — двойной щелчок по `Talkey-….zip` в «Загрузках».
-2. **Перетащите `Talkey` в папку «Программы»** (Applications).
-3. **Откройте Talkey.** macOS скажет, что не может проверить разработчика, — это нормально, приложение не из App Store. Нажмите «Готово», затем:
-   **Системные настройки → Конфиденциальность и безопасность →** прокрутите вниз → **«Всё равно открыть»** → подтвердите паролем.
-4. **Пройдите мастер настройки** — он сам всё покажет:
-   - **Разрешения.** Нажмите «Разрешить» у каждого из трёх пунктов (Микрофон, Мониторинг ввода, Универсальный доступ). Если откроются Системные настройки — включите переключатель у Talkey и вернитесь в окно Talkey: галочка появится сама.
-   - **Модели.** Распознавание речи скачается само (около 1 ГБ). AI-модель для чистки и перевода (5 ГБ) — по кнопке, можно и позже.
-   - **Попробуйте.** Зажмите **правый Shift**, скажите фразу, отпустите.
-   - Включите **«Запускать при входе в систему»** — и забудьте про установку.
+## Installation (5 minutes, once)
 
-## Как пользоваться
+1. **Unzip the archive** — double-click `Talkey-….zip` in Downloads.
+2. **Drag `Talkey` into the Applications folder.**
+3. **Open Talkey.** macOS will say it can't verify the developer — that's expected, the app isn't from the App Store. Click "Done", then go to:
+   **System Settings → Privacy & Security →** scroll down → **"Open Anyway"** → confirm with your password.
+4. **Follow the setup wizard** — it walks you through everything:
+   - **Permissions.** Click "Allow" next to each of the three items (Microphone, Input Monitoring, Accessibility). If System Settings opens, turn on the switch next to Talkey and come back to the Talkey window — the checkmark appears on its own.
+   - **Models.** Speech recognition downloads automatically (about 1 GB). The AI model for cleanup and translation (5 GB) is downloaded with a button — you can do it later, too.
+   - **Give it a try.** Hold the **right Shift**, say a phrase, let go.
+   - Turn on **"Open at login"** — and you're done with setup.
 
-| Что сделать | Что получится |
+## How to use it
+
+| Do this | Get this |
 |---|---|
-| Зажать **правый Shift**, говорить, отпустить | Текст вставится у курсора |
-| Зажать **правый Shift + правый Cmd**, говорить, отпустить | Вставится перевод (по умолчанию на английский) |
-| Нажать любую клавишу во время записи | Запись отменится |
+| Hold **right Shift**, speak, let go | The text is typed at the cursor |
+| Hold **right Shift + right Cmd**, speak, let go | The translation is typed (into English by default) |
+| Press any key while recording | Recording is cancelled |
 
-- Значок Talkey живёт **в строке меню вверху экрана**. Щелчок по нему — меню и окно настроек. Окно можно закрыть: диктовка продолжит работать.
-- **Созвоны:** вкладка «Созвоны» → «Начать запись». После звонка Talkey сделает расшифровку и итог. Предупредите собеседников, что записываете.
-- Клавиши, язык перевода и остальное меняется в окне Talkey → **Настройки**.
+- The Talkey icon lives **in the menu bar at the top of the screen**. Click it for the menu and the settings window. You can close the window — dictation keeps working.
+- **Calls:** the "Calls" tab → "Start recording". After the call, Talkey makes a transcript and a summary. Let the other people know you're recording.
+- Keys, translation language and everything else can be changed in the Talkey window → **Settings**. The app's interface language is there too.
 
-## Обновления
+## Updates
 
-Talkey обновляется сам: когда выйдет новая версия, появится окно — нажмите **«Установить обновление»**. Проверить вручную: значок в строке меню → «Проверить обновления…».
+Talkey updates itself: when a new version comes out, a window appears — click **"Install Update"**. To check manually: the menu bar icon → "Check for Updates…".
 
-## Если что-то не работает
+## If something doesn't work
 
-- **Ничего не вставляется** — проверьте, что у Talkey включены все три разрешения: Системные настройки → Конфиденциальность и безопасность → Микрофон / Мониторинг ввода / Универсальный доступ. После включения перезапустите Talkey.
-- **Не реагирует на клавишу** — держите правый Shift чуть дольше (от полсекунды).
-- **Другая проблема** — окно Talkey → Настройки → «Помощь» → **«Сообщить о проблеме»**: отчёт скопируется (без текста ваших диктовок), пришлите его мне.
+- **Nothing gets typed** — make sure Talkey has all three permissions: System Settings → Privacy & Security → Microphone / Input Monitoring / Accessibility. After turning them on, restart Talkey.
+- **The key does nothing** — hold the right Shift a little longer (about half a second).
+- **Any other problem** — Talkey window → Settings → "Help" → **"Report a problem"**: a report is copied (without the text of your dictations) — send it to me.
