@@ -3,6 +3,24 @@
     <channel>
         <title>Talkey</title>
         <item>
+            <title>2026.12.13</title>
+            <pubDate>Sun, 13 Dec 2026 09:46:44 +0100</pubDate>
+            <sparkle:version>20261213.0946</sparkle:version>
+            <sparkle:shortVersionString>2026.12.13</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h3>Talkey 2026.12.13</h3><ul>
+<li>Автозапуск: если macOS не даёт его включить, Talkey подскажет, что делать, и откроет «Объекты входа»</li>
+</ul>
+]]></description>
+            <enclosure url="https://raw.githubusercontent.com/AndrewKrupenko/talkey-updates/main/Talkey-20261213.0946.zip" length="22688262" type="application/octet-stream" sparkle:edSignature="3YvlZgKMcE4hpi+arUh+y/uvrtS6yFNF/XEAUh0ofzjXbYFbjEy2zffJrTa6pyT8y2DU4LYZuk9rbXz4iVBUCA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://raw.githubusercontent.com/AndrewKrupenko/talkey-updates/main/Talkey20261213.0946-20261212.2207.delta" sparkle:deltaFrom="20261212.2207" length="981890" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Pk6+V4oklrA757ToJXvNxwAgPTTe2BSCvKy044lZXULFYghYbH71dmGSTf7HXQCWLbiOi9Xr70zALNzyVvC6Aw=="/>
+                <enclosure url="https://raw.githubusercontent.com/AndrewKrupenko/talkey-updates/main/Talkey20261213.0946-20261212.1732.delta" sparkle:deltaFrom="20261212.1732" length="1228870" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="AeicmxMdv5qI/kc+r57VeKTtOgpbelnjgtb4Yg9cMBtTkHxMhFdWdDL2Nz2boprwxKI9sfyQNW3YRifOtjtMBw=="/>
+                <enclosure url="https://raw.githubusercontent.com/AndrewKrupenko/talkey-updates/main/Talkey20261213.0946-20261212.1709.delta" sparkle:deltaFrom="20261212.1709" length="1201730" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ZgStyk2ZmV4FfD54WJpkLTFyxthHAaLKmztCASacUMUSSaerVidk2DGqy6By7/2icyChdXqIHp38j/kblYszBQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>2026.12.12</title>
             <pubDate>Sat, 12 Dec 2026 22:07:38 +0100</pubDate>
             <sparkle:version>20261212.2207</sparkle:version>
@@ -36,22 +54,6 @@
             <sparkle:deltas>
                 <enclosure url="https://raw.githubusercontent.com/AndrewKrupenko/talkey-updates/main/Talkey20261212.1732-20261212.1709.delta" sparkle:deltaFrom="20261212.1709" length="859122" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="cKuXMeOOOsCB2y72oMsLxR5gx0zm461dLG6N/Lg5YeE/YfWdpd2ZF3LGgU1tWJ1XfvL8aDre1JNlGlzS2HOMCg=="/>
             </sparkle:deltas>
-        </item>
-        <item>
-            <title>2026.12.12</title>
-            <pubDate>Sat, 12 Dec 2026 17:09:42 +0100</pubDate>
-            <sparkle:version>20261212.1709</sparkle:version>
-            <sparkle:shortVersionString>2026.12.12</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<h3>Talkey 2026.12.12</h3><ul>
-<li>Новое название — Talkey, и своя иконка</li>
-<li>Журнал: можно выбрать, сколько дней его хранить, или не хранить вовсе</li>
-<li>«Сообщить о проблеме» — копирует отчёт без текста ваших диктовок</li>
-<li>Окно обновлений теперь на русском</li>
-</ul>
-]]></description>
-            <enclosure url="https://raw.githubusercontent.com/AndrewKrupenko/talkey-updates/main/Talkey-20261212.1709.zip" length="22667713" type="application/octet-stream" sparkle:edSignature="GtEGZCBxNZev4eIHRpvVgyyuz2cnjNGFI+un7RW+nrR+Pfcl2pYvlHXBsTRW3Sr7vHyNuND5eZzXeIydBH/sCQ=="/>
         </item>
     </channel>
 </rss>
