@@ -6,7 +6,7 @@ Hold a key, speak, let go — the text appears wherever your cursor is: in email
 
 ## ⬇️ Download
 
-**[Download Talkey 2026.12.18](https://raw.githubusercontent.com/AndrewKrupenko/talkey-updates/main/Talkey-20261218.2042.zip)**
+**[Download Talkey 2026.12.19](https://raw.githubusercontent.com/AndrewKrupenko/talkey-updates/main/Talkey-20261219.0022.zip)**
 
 Requires a Mac with Apple Silicon (M1 or newer) and macOS 14 or newer, plus about 7 GB of free disk space for the models.
 
