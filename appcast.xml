@@ -3,6 +3,32 @@
     <channel>
         <title>Talkey</title>
         <item>
+            <title>2026.12.24</title>
+            <pubDate>Thu, 24 Dec 2026 23:38:48 +0100</pubDate>
+            <sparkle:version>20261224.2337</sparkle:version>
+            <sparkle:shortVersionString>2026.12.24</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h3>Talkey 2026.12.24</h3><ul>
+<li>Обработку фразы можно прервать клавишей Esc. Сказанное сохранится в Истории</li>
+<li>Меньше ожидания: если Gemma не готова, текст вставляется сразу. При долгой обработке видно, что происходит</li>
+<li>«Ну», «э-э» и «В общем,» убираются мгновенно, без AI</li>
+<li>Чистка текста больше не может потерять «не», глагол или число</li>
+<li>Два быстрых Cmd+клика больше не включают запись</li>
+<li>Скопированное не пропадает из буфера обмена, если диктовать две фразы подряд</li>
+<li>Диктовка во время созвона не попадает в его расшифровку</li>
+<li>Если звук созвона перестал записываться, Talkey попробует восстановить его и предупредит</li>
+<li>В отчёт о проблеме больше не может попасть текст диктовки</li>
+</ul>
+]]></description>
+            <enclosure url="https://raw.githubusercontent.com/AndrewKrupenko/talkey-updates/main/Talkey-20261224.2337.zip" length="22776422" type="application/octet-stream" sparkle:edSignature="eEMLjkqWNfL+q3t32FuCGjkk60DqvyZmpAODBhVWEntTAxCiMqcXt5O+nCm45QXDh/T98Lm16KsHYuVZ+nwEAg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://raw.githubusercontent.com/AndrewKrupenko/talkey-updates/main/Talkey20261224.2337-20261219.0022.delta" sparkle:deltaFrom="20261219.0022" length="1275482" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ykXJgXS8E5HnRMsat0DaXmqwpQZoAHqU/Ds5pIpohKl3EQ9XVGlTXce1bB3GC5NAt5TW/NJ1XZedfdLTSH73Dw=="/>
+                <enclosure url="https://raw.githubusercontent.com/AndrewKrupenko/talkey-updates/main/Talkey20261224.2337-20261218.2042.delta" sparkle:deltaFrom="20261218.2042" length="1337262" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="MnnzosvWi3Iggi9UJM4SOYB+KmtXA7UO40xX5XQXFMDx+UhnWbHSsK6fJKbdxMlg2qoxx2ZVYV1zKR0L1oWqCw=="/>
+                <enclosure url="https://raw.githubusercontent.com/AndrewKrupenko/talkey-updates/main/Talkey20261224.2337-20261218.2017.delta" sparkle:deltaFrom="20261218.2017" length="1333022" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Y6YBHIO3p27/4fzxc3JAb0h/WDE7q1ZdERJtwtHMgOK2WS32XE8mVv7eS+FBtY44vtk03HHdhtxJtAtphs6ICg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>2026.12.19</title>
             <pubDate>Sat, 19 Dec 2026 00:22:48 +0100</pubDate>
             <sparkle:version>20261219.0022</sparkle:version>
@@ -28,27 +54,6 @@
                 <enclosure url="https://raw.githubusercontent.com/AndrewKrupenko/talkey-updates/main/Talkey20261218.2042-20261218.2017.delta" sparkle:deltaFrom="20261218.2017" length="986926" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="0EpwMfJT7JWffERwkjcsks9PnEZo+rjqvV1bL3X6och1HzHwcdQ8rZZtkyKydjB/fgjylQjUJFsxDqEytWNFDg=="/>
                 <enclosure url="https://raw.githubusercontent.com/AndrewKrupenko/talkey-updates/main/Talkey20261218.2042-20261218.1849.delta" sparkle:deltaFrom="20261218.1849" length="1147474" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Z6jSPfSSe0ztVVeDH5QbRJX4pEkuhyGm+dgoe63HTJZQZLPCqagMJSGKORtOPmMqOTB1fytI/Ex0tFKrbPifAA=="/>
                 <enclosure url="https://raw.githubusercontent.com/AndrewKrupenko/talkey-updates/main/Talkey20261218.2042-20261218.1835.delta" sparkle:deltaFrom="20261218.1835" length="1263582" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="p05n5vOUuCCjuW3SB2PIwTJpWOmgh/B7CArjvXhdRI9LmusVWYdpWEMOJV/1du4RJ431nDqxVtAx/EeHQGclDA=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>2026.12.18</title>
-            <pubDate>Fri, 18 Dec 2026 20:17:29 +0100</pubDate>
-            <sparkle:version>20261218.2017</sparkle:version>
-            <sparkle:shortVersionString>2026.12.18</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<h3>Talkey 2026.12.18</h3><ul>
-<li>Для Mac с 8 ГБ памяти — облегчённая модель Gemma 4 E2B: вдвое легче и быстрее. В Настройках можно скачать её или переключиться на неё</li>
-<li>Слова-паразиты в начале фразы («Ну,», «Короче,», «Э-э,») убираются при обработке диктовки</li>
-<li>Переводчик Apple: «Показать загрузку» открывает языки перевода в Системных настройках, где видно, что скачано</li>
-<li>Если языки Apple ещё не скачаны, переводит Gemma</li>
-</ul>
-]]></description>
-            <enclosure url="https://raw.githubusercontent.com/AndrewKrupenko/talkey-updates/main/Talkey-20261218.2017.zip" length="22735003" type="application/octet-stream" sparkle:edSignature="DNQSgblNKuZSEEq8MQ/h4RPzyh+HM4P9gjrL3bTAbv/7ILeHHxal3Jpe8z6AijpEDm8k8bx8Wc7xJTB4WQGUAQ=="/>
-            <sparkle:deltas>
-                <enclosure url="https://raw.githubusercontent.com/AndrewKrupenko/talkey-updates/main/Talkey20261218.2017-20261218.1849.delta" sparkle:deltaFrom="20261218.1849" length="1069730" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="c81XEHXcv9ZPwt11zfblt98np+Brsd5HBWES404qJAMTrYcRCw+DyyjT4vkSdk4/v7D7nqD/b3NQYDNuCXuzBw=="/>
-                <enclosure url="https://raw.githubusercontent.com/AndrewKrupenko/talkey-updates/main/Talkey20261218.2017-20261218.1835.delta" sparkle:deltaFrom="20261218.1835" length="1181998" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="CEFRk79tIyzXXJH8lh207jHiKVQs583GJg/iMho9iGd/Ab4Z3Kl5Sng9o/gQffK1Jpqz8oGh0XDSrZrUi2DqDw=="/>
-                <enclosure url="https://raw.githubusercontent.com/AndrewKrupenko/talkey-updates/main/Talkey20261218.2017-20261215.2007.delta" sparkle:deltaFrom="20261215.2007" length="1219154" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Eg6ERldKE1dJ2qIGmFBwpS2yCzyw5I+hsZQU9H4MhpBFfDASW57aji9lX0gYVKotKhtsOzhwQ4YSpDgbuAmIBw=="/>
             </sparkle:deltas>
         </item>
     </channel>
