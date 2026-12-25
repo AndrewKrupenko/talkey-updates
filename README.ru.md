@@ -6,7 +6,7 @@
 
 ## ⬇️ Скачать
 
-**[Скачать Talkey 2026.12.25](https://raw.githubusercontent.com/AndrewKrupenko/talkey-updates/main/Talkey-20261225.1505.zip)**
+**[Скачать Talkey 2026.12.25](https://raw.githubusercontent.com/AndrewKrupenko/talkey-updates/main/Talkey-20261225.1525.zip)**
 
 Нужен Mac на Apple Silicon (M1 и новее) и macOS 14 или новее. На диске — около 7 ГБ свободного места под модели.
 
