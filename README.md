@@ -6,7 +6,7 @@ Hold a key, speak, let go — the text appears wherever your cursor is: in email
 
 ## ⬇️ Download
 
-**[Download Talkey 2026.12.25](https://raw.githubusercontent.com/AndrewKrupenko/talkey-updates/main/Talkey-20261225.1011.zip)**
+**[Download Talkey 2026.12.25](https://raw.githubusercontent.com/AndrewKrupenko/talkey-updates/main/Talkey-20261225.1505.zip)**
 
 Requires a Mac with Apple Silicon (M1 or newer) and macOS 14 or newer, plus about 7 GB of free disk space for the models.
 
@@ -18,7 +18,7 @@ Requires a Mac with Apple Silicon (M1 or newer) and macOS 14 or newer, plus abou
    **System Settings → Privacy & Security →** scroll down → **"Open Anyway"** → confirm with your password.
 4. **Follow the setup wizard** — it walks you through everything:
    - **Permissions.** Click "Allow" next to each of the three items (Microphone, Input Monitoring, Accessibility). If System Settings opens, turn on the switch next to Talkey and come back to the Talkey window — the checkmark appears on its own.
-   - **Models.** Speech recognition downloads automatically (about 650 MB). The AI model for cleanup and translation (5 GB) is downloaded with a button — you can do it later, too.
+   - **Models.** Speech recognition downloads automatically (about 650 MB). The AI model for cleanup and translation (5 GB) is downloaded with a button — you can do it later, too. On a Mac with 8 GB of memory it is off by default: dictation, Apple translation and call transcripts work without it, and a light model (3.6 GB) can be turned on in Settings.
    - **Give it a try.** Hold the **right Shift**, say a phrase, let go.
    - Turn on **"Open at login"** — and you're done with setup.
 
